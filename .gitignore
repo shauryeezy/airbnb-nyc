@@ -1,0 +1,9 @@
+# Data Files
+data/*.csv
+data/*.xlsx
+data/geo/*
+
+# System Files
+.DS_Store
+Thumbs.db
+.ipynb_checkpoints/
